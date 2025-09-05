@@ -1,0 +1,16 @@
+# Code created by Isabella Jimenez
+# 9D 5 sep 2025
+# exercise 1
+
+age=14
+name="Isabella"
+last_name="Jimenez Mendoza"
+
+counter=0
+counter += 1
+
+message= "hello" + name
+message_2= "hello" + last_name
+message_print= print(message+ ""+ message_2)
+
+
